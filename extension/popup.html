@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WriteAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <div class="logo-icon">✦</div>
+        <span class="logo-text">WriteAI</span>
+      </div>
+      <div class="usage-badge" id="usageBadge">
+        <span id="usageCount">10</span> free left
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="input-section">
+      <div class="input-label">Your text</div>
+      <textarea
+        id="inputText"
+        class="text-area"
+        placeholder="Paste text here or select text on any webpage..."
+        rows="5"
+      ></textarea>
+      <div class="char-count" id="charCount">0 / 1000</div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="actions-label">What do you want?</div>
+    <div class="actions-grid">
+      <button class="action-btn" data-action="Rewrite this more clearly and professionally">
+        <span class="action-icon">✍️</span> Rewrite
+      </button>
+      <button class="action-btn" data-action="Summarize this in 2-3 sentences">
+        <span class="action-icon">📝</span> Summarize
+      </button>
+      <button class="action-btn" data-action="Fix all grammar and spelling mistakes in">
+        <span class="action-icon">✅</span> Fix Grammar
+      </button>
+      <button class="action-btn" data-action="Make this text more professional and formal">
+        <span class="action-icon">💼</span> Formal
+      </button>
+      <button class="action-btn" data-action="Make this text shorter and more concise">
+        <span class="action-icon">✂️</span> Shorten
+      </button>
+      <button class="action-btn" data-action="Make this text more casual and friendly">
+        <span class="action-icon">😊</span> Casual
+      </button>
+    </div>
+
+    <!-- Output Area -->
+    <div class="output-section" id="outputSection" style="display:none;">
+      <div class="output-header">
+        <div class="output-label">Result</div>
+        <button class="copy-btn" id="copyBtn">Copy ✦</button>
+      </div>
+      <div class="output-text" id="outputText"></div>
+    </div>
+
+    <!-- Loading -->
+    <div class="loading" id="loading" style="display:none;">
+      <div class="spinner"></div>
+      <span>Writing...</span>
+    </div>
+
+    <!-- Error -->
+    <div class="error-box" id="errorBox" style="display:none;">
+      <span id="errorMsg">Something went wrong.</span>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <a href="#" id="upgradeLink">⚡ Upgrade for unlimited</a>
+    </div>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
